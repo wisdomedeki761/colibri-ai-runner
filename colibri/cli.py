@@ -10,6 +10,8 @@ import sys
 import runpy
 
 
+import utils.transport
+import utils.session
 def main():
     here = os.path.dirname(os.path.abspath(__file__))
     engine_dir = os.path.join(os.path.dirname(here), "c")
