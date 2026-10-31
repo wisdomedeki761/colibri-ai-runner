@@ -217,6 +217,8 @@ def main():
     if not a.models_backend and Handler.backend.hostname in ("127.0.0.1", "localhost", "::1"):
         try:   # the gateway is on this machine: the Models page is served from here
             import models
+import utils.transport
+import utils.session
             models.start(a.backend, a.models_dir)
             Handler.models = models
         except Exception as e:   # noqa: BLE001 - a tree without colibri's setup modules: no Models page
